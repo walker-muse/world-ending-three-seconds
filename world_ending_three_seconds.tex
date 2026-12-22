@@ -1,0 +1,33 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{graphicx,booktabs,tabularx,amsmath,hyperref,float}
+\title{The World Ending in Three Seconds Problem}
+\author{Walker}
+\date{AI written desk study, December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We estimate the probability that the world ends in the next three seconds. Completion within the window and trigger within the window are separated. Completion of human extinction, civilization collapse or Earth destruction within three seconds is effectively zero under known mechanisms. Only vacuum decay arrival could finish that fast, at about $10^{-146}$ central probability. Trigger in the next three seconds that eventually ends humanity is larger, about $1.2\times10^{-11}$ to $7.5\times10^{-11}$ from elicited extinction risk by 2100 annualised at constant hazard. Broader existential total including collapse or dystopia reaches about $1.7\times10^{-10}$. Dominant terms are anthropogenic elicitations, not measured rates. Natural extinction bound gives below about $1.1\times10^{-12}$ in three seconds. World almost certainly survives the next three seconds, and the main uncertainty is human judgement about human inventions.
+\end{abstract}
+\section{Definitions}
+World ending can mean human extinction, civilization collapse, Earth destruction, or universe vacuum decay. Completion means end state reached inside three seconds. Trigger means event starts inside three seconds and eventually causes end state. Most pathways cannot complete in three seconds even if triggered. Nuclear war, pandemic, asteroid impact effects, supervolcano climate effects and AI catastrophe unfold over hours to years. Vacuum bubble wall travels near light speed and is the only listed mechanism that can finish locally inside the window.
+\section{Method}
+Three seconds is $9.506\times10^{-8}$ of a year. For annual hazard $\lambda$, probability in window is approximately $\lambda\times9.506\times10^{-8}$. Century probability $P$ annualises as $\lambda=-\ln(1-P)/100$, assuming constant hazard. That assumption is flagged. AI and engineered biology hazards are future loaded, so immediate three second trigger risk is likely lower than annualised average. Nuclear risk is state dependent, and current alert state was not assessed.
+\begin{table}[H]\centering\small\begin{tabularx}{\textwidth}{lXX}\toprule Input & Value & Basis\\\midrule Natural extinction & likely below 1 in 87,000 per year & Data bound\\ 140 m asteroid & once in 20,000 years & Model\\ Supervolcano & return about 17,000 years & Geological data\\ Vacuum lifetime & about $10^{139}$ years central & Theory calculation\\ Extinction by 2100 & 1 percent superforecasters, 6 percent experts & Elicitation\\ Catastrophe by 2100 & 9 percent superforecasters, 20 percent experts & Elicitation\\\bottomrule\end{tabularx}\caption{Inputs by evidence basis.}\end{table}
+\section{Results}
+Completion probability is effectively zero. No asteroid, supervolcano, supernova, gamma ray burst, nuclear exchange, pandemic, AI system or climate pathway kills everyone in three seconds. Earth destruction requires unbinding energy near $10^{32}$ joules, about a billion times Chicxulub impact energy, with no known incoming mechanism. Vacuum arrival central probability near $10^{-146}$ in three seconds, negligible even allowing exponent level theory disagreement.
+Trigger probability is dominated by anthropogenic elicitation. Extinction by 2100 at 1 to 6 percent annualises to three second trigger probability $1.2\times10^{-11}$ to $7.5\times10^{-11}$, roughly 1 in 83 billion to 1 in 13 billion. Civilization catastrophe proxy gives $1.2\times10^{-10}$ to $2.7\times10^{-10}$. Nuclear war onset surveys give higher onset probability, up to about $2.4\times10^{-9}$ in three seconds at high end, but conditional probability that onset causes extinction or collapse is unknown and likely low.
+\begin{figure}[H]\centering\includegraphics[width=0.9\textwidth]{figures/fig_rates.pdf}\caption{Three second probabilities on log scale. Completion and trigger meanings differ.}\end{figure}
+\section{Natural pathways}
+Natural background extinction bound from human survival record is likely below 1 in 87,000 per year, below about $1.1\times10^{-12}$ in three seconds. Asteroid 1 km class trigger is about $1.4\times10^{-13}$. Ten kilometre class is about $9.5\times10^{-16}$. Supervolcano onset is about $5.6\times10^{-12}$, but eruption is not extinction. Nearby supernova and lethal gamma ray burst triggers are near $10^{-16}$. Natural terms sit far below anthropogenic elicited terms.
+\section{What could be wrong}
+Elicitation reliability dominates. Experts and superforecasters differ by factor six on extinction by 2100, and category estimates differ by orders. Constant hazard annualisation overstates immediate AI and biology trigger risk if capability thresholds lie in future. It understates nuclear risk during a crisis and overstates it during calm. Current conditional state was not assessed. Unknown mechanisms cannot be quantified, only bounded weakly by survival record.
+\section{Limitations}
+Several elicitation splits came through secondary summaries. Vacuum lifetime estimates disagree at exponent level while remaining negligible. No credible quantified rate was found for some speculative pathways. Completion definition excludes subjective world ending, market crash, or personal catastrophe.
+\section{Conclusion}
+Chance world ends in next three seconds is effectively zero if ending means completed. Chance a trigger starts in next three seconds that eventually ends humanity is roughly one in tens of billions under elicited annualised risk. That is small enough to finish reading this sentence, which took longer than three seconds and therefore already tested the hypothesis.
+\section*{Appendix: reproducing the results}
+Folder holds model, figure, results, claims file and build script. \texttt{build.sh} runs model and compiles PDF. \texttt{claims.csv} lists sourced claims, basis and how each was read.
+\section*{References}
+Snyder-Beattie et al., Scientific Reports, 2019. NASA asteroid facts, updated 2026. Rougier et al., supervolcano return periods, 2018. Andreassen, Frost and Schwartz, vacuum decay, 2018. XPT existential risk elicitation, 2022. Ord, The Precipice, 2020.
+\end{document}

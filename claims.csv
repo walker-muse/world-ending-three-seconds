@@ -1,0 +1,12 @@
+claim,value,basis,source_or_reason,how_read
+Three seconds fraction of year,9.506e-8,Calculated,Calendar arithmetic,Derived
+Natural extinction bound,likely below 1 in 87000 per year,Data,Snyder-Beattie et al 2019,Deep research summary
+140 m asteroid interval,20000 years,Data,NASA asteroid facts updated 2026,Deep research summary
+1 km asteroid interval,700000 years,Data,NASA asteroid facts,Deep research summary
+Supervolcano return,17000 years,Data,Rougier et al 2018,Deep research summary
+Vacuum lifetime,1e139 years central,Calculated,Andreassen Frost Schwartz 2018,Deep research summary
+Extinction by 2100,1 percent superforecasters 6 percent experts,Elicitation,XPT 2022 reported 2023,Deep research summary
+Catastrophe by 2100,9 percent superforecasters 20 percent experts,Elicitation,XPT 2022,Deep research summary
+Nuclear onset,0.25 to 2.5 percent per year,Elicitation,Survey summaries,Deep research summary
+AI extinction,Ord 1 in 10 per century,Elicitation,Ord Precipice,Deep research summary
+Engineered pandemic,Ord 1 in 30 per century,Elicitation,Ord Precipice,Deep research summary

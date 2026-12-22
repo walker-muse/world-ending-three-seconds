@@ -1,0 +1,37 @@
+{
+  "three_second_fraction_year": 9.506426344208685e-08,
+  "rows": [
+    {
+      "name": "Vacuum arrival",
+      "probability": 9.5e-147
+    },
+    {
+      "name": "Earth destruction known",
+      "probability": 1e-16
+    },
+    {
+      "name": "Natural extinction bound",
+      "probability": 1.1e-12
+    },
+    {
+      "name": "Human extinction trigger low",
+      "probability": 1.2e-11
+    },
+    {
+      "name": "Human extinction trigger high",
+      "probability": 7.5e-11
+    },
+    {
+      "name": "Ord existential total",
+      "probability": 1.7e-10
+    },
+    {
+      "name": "Collapse proxy high",
+      "probability": 2.7e-10
+    },
+    {
+      "name": "Nuclear onset high",
+      "probability": 2.4e-09
+    }
+  ]
+}
